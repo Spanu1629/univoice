@@ -102,7 +102,8 @@ Use the knowledge ledger for project choices as they are confirmed.
 
 ## 5. Release
 
-Git is on an unborn `main` branch with no remote. The delivery workflow is open in Q-004.
+The public GitHub repository is [Spanu1629/univoice](https://github.com/Spanu1629/univoice).
+Local `main` tracks `origin/main`. The remaining delivery workflow is open in Q-004.
 
 ## 6. Definition of done
 

@@ -1,2 +1,19 @@
 .claude/worktrees/
 .codex/worktrees/
+
+# Local environment files. Keep example files available for documentation.
+.env
+.env.*
+.envrc
+!.env.example
+!.env.*.example
+
+# Local secrets and private credentials.
+.secrets/
+secrets/
+.aws/credentials
+.netrc
+*.key
+*.pem
+*.p12
+*.pfx
